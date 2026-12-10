@@ -36,10 +36,8 @@ tinkering: making multi-agent work readable at a glance
 
 ### Toolbox
 
-| | |
-|---|---|
-| **Frontend** | TypeScript · React · Next.js · Redux · React Query · Storybook |
-| **Backend** | Node.js · Express · Go · gRPC · PostgreSQL · Prisma |
-| **Quality** | Jest · Cypress · integration tests on recorded responses · Sentry |
-| **Delivery** | Docker · GitLab CI · Kubernetes-based PaaS |
-| **Agents** | Claude Code · MCP · skills and hooks |
+- **Frontend:** TypeScript · React · Next.js · Redux · React Query · Storybook
+- **Backend:** Node.js · Express · Go · gRPC · PostgreSQL · Prisma
+- **Quality:** Jest · Cypress · integration tests on recorded responses · Sentry
+- **Delivery:** Docker · GitLab CI · Kubernetes-based PaaS
+- **Agents:** Claude Code · MCP · skills and hooks
