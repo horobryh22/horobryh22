@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/horobryh22/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-horobryh22-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://t.me/dev_i_v"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@dev__i__v-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <a href="https://t.me/horobryh22"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@horobryh22-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
 </p>
 
 ### Hi, I'm Ilya
