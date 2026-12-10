@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1117"/><stop offset="1" stop-color="#1a1f2b"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2ff"/><stop offset="1" stop-color="#c58cff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#2a3040"/></pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="760" y="0" width="440" height="280" fill="url(#grid)" opacity=".9"/>
+  <text x="64" y="118" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#e8e9ec" letter-spacing="-1">Ilya Khorobrykh</text>
+  <text x="64" y="166" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#9aa1ad">Senior Fullstack Engineer · Tech Lead</text>
+  <rect x="64" y="192" width="120" height="5" rx="2.5" fill="url(#ac)"/>
+  <text x="64" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#7aa2ff">React · Next.js · Node.js · Go · coding agents</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17">
+    <rect x="850" y="56" width="290" height="172" rx="12" fill="#0f1117" stroke="#2a3040"/>
+    <circle cx="874" cy="78" r="5" fill="#ff5f57"/><circle cx="892" cy="78" r="5" fill="#febc2e"/><circle cx="910" cy="78" r="5" fill="#28c840"/>
+    <text x="874" y="124" fill="#9aa1ad">$ <tspan fill="#e8e9ec">whereami</tspan></text>
+    <text x="874" y="150" fill="#7aa2ff">Batumi, Georgia</text>
+    <text x="874" y="186" fill="#9aa1ad">$ <tspan fill="#e8e9ec">status</tspan></text>
+    <text x="874" y="210" fill="#c58cff">building with agents</text>
+  </g>
+</svg>
