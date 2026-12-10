@@ -10,7 +10,7 @@
 
 ### Hi, I'm Ilya
 
-Fullstack engineer with 5 years in production web: React and Next.js on the front, Node.js and Go on the back. I lead a product team at [Tutu](https://www.tutu.ru), a large travel platform, and live in Batumi, Georgia.
+Fullstack engineer with 5 years in production web: React and Next.js on the front, Node.js and Go on the back. I lead a product team at a large travel platform and live in Batumi, Georgia.
 
 Lately most of my free time goes into tooling for coding agents: Claude Code skills and hooks, MCP servers, and mods for the [Herdr](https://herdr.dev) desktop app.
 
@@ -43,5 +43,3 @@ tinkering: making multi-agent work readable at a glance
 | **Quality** | Jest · Cypress · integration tests on recorded responses · Sentry |
 | **Delivery** | Docker · GitLab CI · Kubernetes-based PaaS |
 | **Agents** | Claude Code · MCP · skills and hooks |
-
-<sub>Open to Senior Fullstack and Frontend roles, remote or with relocation.</sub>
