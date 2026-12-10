@@ -1,60 +1,13 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <div id="badges">
-     <a>
-       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-     </a>
-     <a>
-       <img src="https://img.shields.io/badge/Codewars-grey?style=for-the-badge&logo=codewars&logoColor=red" alt="Codewars Badge"/>
-     </a>
-     <a>
-       <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-    </a>
-  </div>
-  <img src="https://komarev.com/ghpvc/?username=horobryh22&style=flat-square&color=blue" alt="counter"/>
-  <h1>
-    Hey there! I'm Ilya
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  </h1>
-</div>
-  <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
-</div>
+### Hi, I'm Ilya
 
+Developer from Moscow. I started in frontend (TypeScript, React) and now build tooling around coding agents: Claude Code skills and hooks, MCP servers, and mods for the [Herdr](https://herdr.dev) desktop app. Day to day I also write Go services.
 
+**Now:** making multi-agent work readable at a glance: which agent runs where, what it is waiting for, what it already finished.
 
-### :man_technologist: About Me :
-I am a Frontend Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Russia.
-- :telescope:  I like building web applications and exploring new web technologies.
+### Start here
 
-- :zap: In my free time, I solve problems on Codewars, read tech articles and watch tech videos on Youtube
+- **[herdr-mods](https://github.com/horobryh22/herdr-mods)**: mods and layouts for Herdr. `side-tree` shows one sidebar tree of machine > repo > worktree > agents > sub-agents. Contributions welcome.
 
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/horobryh-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/hororbryh22)
+### Stack
 
-- :page_with_curl: Please have a look at my CV for more details about me. I'm open to feedback and suggestions!
-
- - :envelope: You can shoot me an email at [![Linkedin Badge](https://img.shields.io/badge/-horobryh17@gmail.com-blue?style=flat&logo=Google&logoColor=white)](https://horobryh17@gmail.com) ! I'll try to respond as soon as I can.
- 
- ---
-
-### :hammer_and_wrench: Languages and Tools :
-<div>
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TS" alt="TS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-original.svg" title="ESLint" **alt="ESLint" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/storybook/storybook-original.svg" title="Storybook" **alt="Storybook" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jest/jest-plain.svg" title="Storybook" **alt="Storybook" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
- 
-</div>
-
- ---
-
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=horobryh22&theme=dark&background=000000)](https://git.io/streak-stats)
-# [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=horobryh22&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+TypeScript · React · Node.js · Go · Claude Code · MCP · Docker
